@@ -1,0 +1,14 @@
+A Wireless Sensor Network (WSN) consists of several components that work together to collect, transmit, and analyze environmental data. The main elements include sensor nodes (sensor motes), sensors, base stations, and a GUI.
+
+1. Sensor / Sensor Node (Sensor Mote)
+A sensor node, also called a sensor mote, is a small electronic device used to sense environmental conditions such as temperature, humidity, light, or motion. It contains several hardware components such as sensors, a microcontroller, memory, a radio transceiver, and a power source (usually a battery).
+The sensor collects data from the environment, the microcontroller processes the data, and the radio module sends the data to other nodes or to the base station. Sensor motes are designed to be small, low-power, and capable of wireless communication.
+
+2. Sensor
+A sensor is the component that detects physical or environmental changes and converts them into electrical signals. For example, a temperature sensor measures temperature changes, while a light sensor measures light intensity. These signals are then processed by the microcontroller in the sensor node.
+
+3. Base Station
+The base station acts as a central node that collects data from multiple sensor motes in the network. It usually has more power, memory, and processing capability than regular sensor nodes. The base station receives the data transmitted by sensor nodes and forwards it to a computer or server for storage and analysis.
+
+4. Graphical User Interface (GUI)
+The GUI is a software interface used by users to monitor and control the sensor network. It displays the data collected by the sensor nodes in graphical or visual form such as charts, tables, or real-time readings. Through the GUI, users can analyze sensor data, monitor network status, and manage the sensor nodes.
